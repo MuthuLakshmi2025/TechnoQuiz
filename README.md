@@ -1,0 +1,1 @@
+A simple and interactive Quiz Application built with React.js to test computer-related knowledge. The app provides multiple-choice questions, instant feedback on answers, and a final score at the end.
